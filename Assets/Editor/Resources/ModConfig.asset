@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
+  m_Name: ModConfig
+  m_EditorClassIdentifier: 
+  id: NeedySurvival
+  title: Needy Survival
+  author: Zane1117
+  description: 'How long can you survive endless needy activations?
+
+
+
+    How this mod works (for the people who care):
+
+    - The module in the preview image that shows up in every included mission is what
+    allows the mission to work.
+
+    - Without this ''solvable'' module present, the mission will break and never start.
+
+    - The module will only solve until the last second of the timer is reached, forcing
+    the player to deal with the needy modules for the entire duration of the bombs
+    timer. The mission, of course, completes when the module solves itself.'
+  version: 1.1
+  outputFolder: build
+  previewImage: {fileID: 2800000, guid: e6244ea38cad00444acd3a6a7a05a1b6, type: 3}

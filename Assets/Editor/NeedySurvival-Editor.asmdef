@@ -1,0 +1,10 @@
+{
+  "name": "NeedySurvival-Editor",
+  "references": [
+    "NeedySurvival"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
