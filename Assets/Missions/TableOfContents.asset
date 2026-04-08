@@ -24,12 +24,14 @@ MonoBehaviour:
     - KnobItOut
     - ReactorControl
     - FilingCabinet
+    - AbyssBar
   - Title: Extreme
     MissionIDs:
     - BrokenStovetop
     - VoltageRegulator
     - MathTest
     - CongressionalDebate
+    - Monochrome
   - Title: Twitch Plays
     MissionIDs:
     - DatacenterHackingTP
